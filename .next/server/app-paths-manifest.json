@@ -1,0 +1,17 @@
+{
+  "/_not-found/page": "app/_not-found/page.js",
+  "/(shop)/cart/page": "app/(shop)/cart/page.js",
+  "/(shop)/orders/[id]/page": "app/(shop)/orders/[id]/page.js",
+  "/(shop)/checkout/page": "app/(shop)/checkout/page.js",
+  "/(dashboard)/dashboard/admin/page": "app/(dashboard)/dashboard/admin/page.js",
+  "/(auth)/register/page": "app/(auth)/register/page.js",
+  "/(public)/products/[id]/page": "app/(public)/products/[id]/page.js",
+  "/(auth)/login/page": "app/(auth)/login/page.js",
+  "/(dashboard)/dashboard/products/new/page": "app/(dashboard)/dashboard/products/new/page.js",
+  "/(dashboard)/dashboard/page": "app/(dashboard)/dashboard/page.js",
+  "/(public)/page": "app/(public)/page.js",
+  "/(dashboard)/dashboard/orders/page": "app/(dashboard)/dashboard/orders/page.js",
+  "/(dashboard)/dashboard/products/page": "app/(dashboard)/dashboard/products/page.js",
+  "/(public)/categories/[id]/page": "app/(public)/categories/[id]/page.js",
+  "/(public)/products/page": "app/(public)/products/page.js"
+}
